@@ -1,0 +1,40 @@
+*{
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+body{
+  background:#f4f4f4;
+  padding:16px;
+}
+input,button{
+  padding:6px;
+  margin:4px;
+  font-size:14px;
+}
+#board{
+  width:420px;
+  height:420px;
+  background:#fff;
+  border:2px solid #333;
+  display:grid;
+  grid-template-columns: repeat(10, 1fr);
+  margin:10px 0;
+}
+.cell{
+  border:1px solid #999;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  font-weight:bold;
+}
+.chatBox{
+  margin-top:16px;
+}
+#chatArea{
+  width:400px;
+  height:140px;
+  border:1px solid #999;
+  background:#fff;
+  padding:8px;
+  overflow:auto;
+}

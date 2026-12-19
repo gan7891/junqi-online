@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<title>联网军棋</title>
+<style>
+*{box-sizing:border-box}
+body{padding:20px;font-family:system-ui}
+</style>
+</head>
+<body>
+<h1>军棋房间</h1>
+<div id="msg"></div>
+<script src="/socket.io/socket.io.js"></script>
+<script>
+const io = window.io;
+const socket = io();
+socket.on('connect',()=>{
+  document.getElementById('msg').innerText = "已连上服务器";
+})
+</script>
+</body>
+</html>
